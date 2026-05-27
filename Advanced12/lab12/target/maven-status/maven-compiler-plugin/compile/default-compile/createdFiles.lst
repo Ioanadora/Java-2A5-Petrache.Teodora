@@ -1,0 +1,13 @@
+com\lab12\inspector\ClassInspector.class
+com\lab12\loader\BytecodeEngine.class
+com\lab12\testclasses\AnotherClass.class
+com\lab12\testclasses\TestAnnotation.class
+com\lab12\testclasses\TestClass.class
+com\lab12\app\Main.class
+com\lab12\mock\MockValues.class
+com\lab12\scanner\ClassScanner.class
+com\lab12\loader\DirectoryClassLoader.class
+com\lab12\runner\MethodRunner.class
+com\lab12\app\MainTema.class
+com\lab12\loader\ClassLoaderUtil.class
+com\lab12\compiler\SourceCompiler.class
